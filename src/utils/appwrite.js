@@ -22,5 +22,6 @@ export { ID }; // Export ID class so you can use ID.unique() in your logic
 export const BUCKET_ID = import.meta.env.VITE_APPWRITE_BUCKET_ID;
 export const DATABASE_ID = import.meta.env.VITE_APPWRITE_DATABASE_ID;
 export const COLLECTION_ID = import.meta.env.VITE_APPWRITE_COLLECTION_ID;
+export const POSTS_COLLECTION_ID = import.meta.env.VITE_APPWRITE_POSTS_COLLECTION_ID;
 
 export default client;

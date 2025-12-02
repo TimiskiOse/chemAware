@@ -1,13 +1,11 @@
-import Dashboard from "../component/Dashboard";
-import Footer from "../component/Footer";
+import { AppShell } from "../component/AppShell";
 
 
 
 export default function Home({user, onLogout}) {
   return (
     <>
-      <Dashboard user={user} onLogout={onLogout}/>
-      <Footer />
+      <AppShell user={user} onLogout={onLogout}/>
     </>
   );
 }
