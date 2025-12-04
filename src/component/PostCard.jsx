@@ -106,12 +106,12 @@ const PostCard = ({ post, user }) => {
               </p>
             )}
             {comments.map((comment) => (
-              <div key={comment.id} className="flex gap-2">
+              <div key={comment.comment_id} className="flex gap-2">
                 <div className="bg-white p-3 rounded-lg rounded-tl-none shadow-sm text-sm border border-slate-100 flex-1">
                   <span className="font-bold text-slate-800 block mb-1">
                     {comment.author_name}
                   </span>
-                  <span className="text-slate-600">{comment.text}</span>
+                  <span className="text-slate-600">{comment.content}</span>
                 </div>
               </div>
             ))}

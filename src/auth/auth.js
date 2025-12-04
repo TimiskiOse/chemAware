@@ -20,7 +20,7 @@ export const signUpUser = async (formData) => {
     );
 
     const authId = newUser.$id;
-    // ⭐ IMPORTANT: Create session immediately after signup
+    // Create session immediately after signup
     await account.createEmailPasswordSession(formData.email, formData.password);
 
     // 2. UPLOAD AVATAR (If exists)
@@ -140,6 +140,7 @@ export const getCurrentUser = async () => {
       avatar: userDoc?.avatar || null,
     };
   } catch (error) {
+    console.error("Get Current User Error:", error);
     return null; 
   }
 };
